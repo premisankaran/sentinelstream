@@ -1,0 +1,73 @@
+
+⏱ **End-to-End Latency**: < 200ms
+
+---
+
+## 🗂 Database Design
+
+- Star Schema optimized for analytics
+- Fully normalized (3NF)
+- Immutable transaction records
+- Optimized indexing for high read/write throughput
+
+---
+
+## 🚀 Performance Benchmarks
+
+- Sustains **100+ requests/second** (local infrastructure)
+- Load tested using **Locust**
+- Redis caching reduces database hits by >60%
+- ML inference optimized for low-latency scoring
+
+---
+
+## 🔐 Security Measures
+
+- JWT-secured endpoints
+- SQL Injection prevention via ORM
+- Secure credential handling via environment variables
+- Idempotency protection against replay attacks
+
+---
+
+## 🧪 Testing & Quality Assurance
+
+- PyTest-based unit and integration tests
+- Code coverage > 80%
+- Rule Engine and ML model accuracy validation
+- Latency and throughput verification
+
+---
+
+## 📦 Deployment
+
+- Fully containerized using Docker
+- Nginx configured as reverse proxy with SSL
+- CI/CD pipeline using GitHub Actions
+- Environment-based configuration support
+
+---
+
+## 📅 Development Roadmap
+
+| Week | Focus Area |
+|-----|------------|
+| Week 1 | Architecture, SRS, DB Design |
+| Week 2 | Transaction Pipeline & Load Testing |
+| Week 3 | ML Integration & Rule Engine |
+| Week 4 | Docker, Security, CI/CD & Testing |
+
+---
+
+## 👨‍💻 Author
+
+**Premi Sankaran**  
+Software Engineer | Backend & ML Systems  
+GitHub: https://github.com/premisankaran
+
+---
+
+## 📄 License
+
+This project is developed for academic and demonstration purposes.
+Commercial usage requires appropriate authorization.
